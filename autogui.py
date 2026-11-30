@@ -92,7 +92,7 @@ Searching: {search_words} [app_name]
 you can add words by editing the "open_words" and "search_words" lists in "autogui.py".
 Shortened app names: {app_codes}
 You can add them too by editing the "app_codes" dictionary in the same file
-"""
+""")
     if input("anything else? \n>>>").lower == "yeah":
         main()
 main()  
