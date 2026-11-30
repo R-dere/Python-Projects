@@ -55,6 +55,8 @@ def main():
         open_app(app_to_open)
     elif fin(kill_words):
         app_to_kill = str(usage.split(deadword,1)[1])
+        app_to_kill = app_to_kill.strip()
+        kill(app_to_kill)
 
 
     if input("anything else? \n>>>").lower == "yeah":
