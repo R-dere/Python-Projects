@@ -32,6 +32,9 @@ def open_app(app_to_open=''):
     if not app_to_open == '':
         aut.press('enter')
 
+def kill(app_to_kill=''):
+    
+
 def main():
     global usage
     global deadword
