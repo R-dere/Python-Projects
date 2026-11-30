@@ -34,7 +34,7 @@ def open_app(app_to_open=''):
         aut.press('enter')
 
 def kill(app_to_kill=''):
-    aut.
+    subprocess.call(f"TASKKILL /F /IM {app_to_kill}.exe", shell=True)
 
 def main():
     global usage
