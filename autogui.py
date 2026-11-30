@@ -34,9 +34,6 @@ def open_app(app_to_open=''):
     if not app_to_open == '':
         aut.press('enter')
 
-def kill(app_to_kill=''):
-    subprocess.call(f"TASKKILL /F /IM {app_to_kill}.exe", shell=True)
-
 def main():
     global usage
     global deadword
@@ -54,11 +51,6 @@ def main():
         if app_to_open in [app_to_open for app in app_codes.keys()]:
             open_app(app_codes[app_to_open]) 
         open_app(app_to_open)
-    elif fin(kill_words):
-        app_to_kill = str(usage.split(deadword,1)[1])
-        app_to_kill = app_to_kill.strip()
-        kill(app_to_kill)
-
 
     if input("anything else? \n>>>").lower == "yeah":
         main()
