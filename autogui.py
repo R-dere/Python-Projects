@@ -10,7 +10,7 @@ search_words = ["search","look up", "google",]
 open_words = ["open","start","execute"]
 app_codes = {"ff":"firefox", "dc":"discord", "":""} #shortening the words so you can enter it faster
 kill_words = ["kill","shoot","put down"]
-
+yes_words = ["yes","yeah","ye","y"]
 
 def fin(lis):
     global usage
