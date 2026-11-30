@@ -93,6 +93,6 @@ you can add words by editing the "open_words" and "search_words" lists in "autog
 Shortened app names: {app_codes}
 You can add them too by editing the "app_codes" dictionary in the same file
 """)
-    if input("anything else? \n>>>").lower == "yeah":
+    if input("anything else? \n>>>").lower in yes_words:
         main()
 main()  
