@@ -1,5 +1,6 @@
 import pyautogui as aut
 from time import sleep as wait
+import subprocess
 screenx, screeny = aut.size()
 
 usage = ""
@@ -33,7 +34,7 @@ def open_app(app_to_open=''):
         aut.press('enter')
 
 def kill(app_to_kill=''):
-    
+    aut.
 
 def main():
     global usage
