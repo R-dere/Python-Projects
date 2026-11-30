@@ -52,7 +52,7 @@ def main():
             open_app(app_codes[app_to_open]) 
         open_app(app_to_open)
     elif usage.lower() == "help":
-        print("""
+        print(f"""
 @@@@.  .@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@.  .@@@@
 @@@@  .  *@@@@@@@@@@@@@@@@@@@@@@@@@@@*  . .@@@@
 @@@- - :. .@@@@@@@@@@@@@@@@@@@@@@@@@. .. - =@@@
@@ -81,6 +81,17 @@ def main():
 @@@%@@@@@@@@@@@.  .*@@@@@@@*.  :@@@@@@@@@@@%@@@
 @@@@@@@@@@@@@@@@@=   .@@@.   +@@@@@@@@@@%@@@@@@
 @@@@@@@@@%@@@@@@@@@@.     .@@@@@@@@@@%@@@@@@@@@
+
+Hello and thank you for Using R-Dere's AutoGUI! :D
+
+The command words are as follows:
+
+Opening apps: {open_words} [app_name]
+Searching: {search_words} [app_name]
+
+you can add words by editing the "open_words" and "search_words" lists in "autogui.py".
+Shortened app names: {app_codes}
+You can add them too by editing the "app_codes" dictionary in the same file
 """
     if input("anything else? \n>>>").lower == "yeah":
         main()
