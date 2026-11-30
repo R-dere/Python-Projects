@@ -53,6 +53,8 @@ def main():
         if app_to_open in [app_to_open for app in app_codes.keys()]:
             open_app(app_codes[app_to_open]) 
         open_app(app_to_open)
+    elif fin(kill_words):
+        app_to_kill = str(usage.split(deadword,1)[1])
 
 
     if input("anything else? \n>>>").lower == "yeah":
